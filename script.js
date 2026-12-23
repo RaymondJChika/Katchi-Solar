@@ -33,3 +33,22 @@ if(f)f.addEventListener("submit",function(e){
   document.getElementById("fn").textContent="Your email app should open. If it doesn\u2019t, write to "+EMAIL+".";
 });
 })();
+
+
+// white header (with dark logo) once scrolled, black again at the top
+(function(){
+var h=document.querySelector("header"),logo=h&&h.querySelector("img");
+if(!logo)return;
+var meta=document.querySelector('meta[name="theme-color"]');
+new Image().src="logo-dark.png"; // load early so the swap doesn't flicker
+function update(){
+  var on=window.scrollY>10;
+  if(on===h.classList.contains("light"))return;
+  h.classList.toggle("light",on);
+  logo.src=on?"logo-dark.png":"logo.png";
+  if(meta)meta.content=on?"#ffffff":"#000000";
+}
+window.addEventListener("scroll",update,{passive:true});
+window.addEventListener("pageshow",update);
+update();
+})();
