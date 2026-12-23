@@ -159,7 +159,6 @@ input,select,textarea{max-width:100%;min-width:0}
 @media (min-width:821px){.gal.four{grid-template-columns:repeat(4,1fr)}}
 
 /* white header once the page is scrolled */
-header,header nav a,header .dd-btn{transition:background-color .25s,color .25s}
 header.light{background:#fff;box-shadow:0 2px 14px rgba(11,42,74,.12)}
 header.light nav a,header.light .dd-btn{color:#0B2A4A}
 header.light nav a:hover,header.light .dd-btn:hover,header.light .menu-btn:hover{background:rgba(11,42,74,.07)}
