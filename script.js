@@ -34,7 +34,6 @@ if(f)f.addEventListener("submit",function(e){
 });
 })();
 
-
 // white header (with dark logo) once scrolled, black again at the top
 (function(){
 var h=document.querySelector("header"),logo=h&&h.querySelector("img");
