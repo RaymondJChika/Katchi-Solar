@@ -193,3 +193,22 @@ header.light .dd-btn.cur{color:var(--amber-ink)}}
 
 body{display:flex;flex-direction:column;min-height:100vh;min-height:100lvh}main{flex:1 0 auto}
 html{background:#05101C}
+
+
+/* contact page */
+.csec{padding:2rem 0 4rem}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2rem;align-items:start;max-width:1240px}
+.cform{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(1.25rem,4vw,3rem)}
+.cform h1{font-weight:500;font-size:clamp(2rem,4.2vw,3.2rem)}
+.cform .intro{color:var(--muted);font-size:1.1rem}
+.cform form{grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:1.75rem}
+.cform .full{grid-column:1/-1}
+.cform input,.cform select,.cform textarea{background:var(--bg)}
+.cinfo{background:#1F2B3A;color:#fff;border-radius:22px;padding:2.25rem}
+.cinfo h2{font-size:1.5rem;font-weight:500;margin:0}
+.cinfo p{color:#C3CEDA}
+.cinfo>div{display:flex;gap:1rem;margin-top:1.5rem}
+.cinfo svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--amber);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.cinfo dt{margin:0;color:#C3CEDA;font-weight:500}
+.cinfo dd{overflow-wrap:anywhere}
+@media (max-width:820px){.cgrid,.cform form{grid-template-columns:minmax(0,1fr)}}
