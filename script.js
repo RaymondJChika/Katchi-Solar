@@ -51,3 +51,18 @@ window.addEventListener("scroll",update,{passive:true});
 window.addEventListener("pageshow",update);
 update();
 })();
+
+// shared footer for every page
+(function(){
+var f=document.querySelector("footer");
+if(!f)return;
+var mail="katchisolar@gmail.com";
+f.innerHTML='<div class="wrap fgrid">'
++'<div><img src="logo.png" alt="Katchi Solar Solutions"><p>A family-run solar business serving Gauteng and Zimbabwe, backed by over 20 years of project management and renewable energy experience.</p></div>'
++'<div><h3>Services</h3><a href="installations.html">Solar installations</a><a href="maintenance.html">Solar maintenance</a><a href="trading.html">Energy trading</a></div>'
++'<div><h3>Company</h3><a href="team.html">Meet the team</a><a href="projects.html">Previous projects</a><a href="contact.html">Contact us</a></div>'
++'<div><h3>Talk to us</h3><a href="tel:+27833223966">+27 83 322 3966</a><a href="mailto:'+mail+'">'+mail+'</a><a class="go" href="contact.html">Get in touch →</a></div>'
++'</div><div class="wrap fbase"><span>© '+new Date().getFullYear()+' Katchi Solar Solutions, a division of Katchi Group (Pty) Ltd</span><a href="privacy.html">Privacy notice</a></div>';
+var n=document.getElementById("fn");
+if(n)n.insertAdjacentHTML("beforeend",' See our <a href="privacy.html">privacy notice</a>.');
+})();
