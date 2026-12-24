@@ -28,7 +28,7 @@ var f=document.getElementById("f");
 if(f)f.addEventListener("submit",function(e){
   e.preventDefault();
   var d=new FormData(f);
-  var b="Name: "+d.get("n")+"\nContact: "+d.get("c")+"\nInterested in: "+d.get("s")+"\n\n"+d.get("m");
+  var b="Name: "+d.get("n")+"\nCompany: "+(d.get("co")||"-")+"\nEmail: "+d.get("e")+"\nPhone: "+d.get("p")+"\nMonthly kWh: "+(d.get("k")||"-")+"\nInterested in: "+d.get("s")+"\n\n"+d.get("m");
   location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("Enquiry: "+d.get("s"))+"&body="+encodeURIComponent(b);
   document.getElementById("fn").textContent="Your email app should open. If it doesn\u2019t, write to "+EMAIL+".";
 });
