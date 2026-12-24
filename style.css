@@ -196,7 +196,7 @@ html{background:#05101C}
 
 
 /* contact page */
-.csec{padding:3.5rem 0 4rem}
+.csec{padding:5rem 0 4rem}
 .cgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2rem;align-items:start;max-width:1240px}
 .cform{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:clamp(1.25rem,4vw,3rem)}
 .cform h1{font-weight:500;font-size:clamp(2rem,4.2vw,3.2rem)}
