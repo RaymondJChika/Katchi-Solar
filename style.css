@@ -190,4 +190,4 @@ header.light .dd-btn.cur{color:var(--amber-ink)}}
 .results h3{font-weight:400;margin:0 0 .4rem}
 .results p{color:#D3DEEA;margin:0;font-size:.98rem}
 @media (max-width:820px){.pcards,.rgrid{grid-template-columns:1fr}}
-body{display:flex;flex-direction:column;min-height:100vh;min-height:100lvh}main{flex:1 0 auto}
+
