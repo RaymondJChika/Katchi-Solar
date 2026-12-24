@@ -2,7 +2,7 @@
 box-sizing:border-box}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg);min-height:100%;overscroll-behavior-y:none}
-body{margin:0;min-height:100vh;min-height:100svh;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 'Public Sans',system-ui,sans-serif}
+body{margin:0;min-height:100vh;min-height:100svh;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 'Manrope',system-ui,sans-serif}
 h1,h2,h3{font-family:'Montserrat','Helvetica Neue',Arial,sans-serif;line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
 h1{font-weight:300;font-size:clamp(2.3rem,6.5vw,4.4rem)}
 h1 b{font-weight:700}
@@ -47,8 +47,8 @@ section{padding:4.5rem 0}
 .person p:last-child{color:var(--muted);margin:0}
 .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem}
 form{display:grid;gap:1rem}
-label{font:600 .9rem 'Montserrat',sans-serif;display:grid;gap:.35rem}
-input,select,textarea{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.75rem .85rem;width:100%}
+label{font:600 .9rem 'Manrope',sans-serif;display:grid;gap:.35rem}
+input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:.75rem .85rem;width:100%}
 textarea{min-height:140px;resize:vertical}
 dl{margin:0}dt{font:600 .9rem 'Montserrat',sans-serif;color:var(--muted);margin-top:1.2rem}dd{margin:.15rem 0 0;font-size:1.1rem}
 .note{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
