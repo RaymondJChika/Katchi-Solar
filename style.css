@@ -192,3 +192,4 @@ header.light .dd-btn.cur{color:var(--amber-ink)}}
 @media (max-width:820px){.pcards,.rgrid{grid-template-columns:1fr}}
 
 body{display:flex;flex-direction:column;min-height:100vh;min-height:100lvh}main{flex:1 0 auto}
+html{background:#05101C}
